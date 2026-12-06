@@ -1,0 +1,2 @@
+# Mcr
+Gelecek odaklı ekosistem
